@@ -1,0 +1,9 @@
+[package]
+name = "rust_playground"
+version = "0.1.0"
+edition = "2024"
+description = "由浅入深的 Rust 核心特性学习笔记与可运行示例集"
+
+[dependencies]
+# 本项目坚持零第三方依赖（仅使用 Rust 标准库 std），
+# 让你看清每一个语言特性最纯粹的底层机制与零成本抽象！
